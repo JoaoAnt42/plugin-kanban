@@ -12,9 +12,6 @@ Agent of Empires 1.29.0 or newer, before 2.0.0, and Node 22 or newer on the
 `PATH` of the AoE daemon. The built worker and page are committed under `dist/`,
 so install runs no build step and needs no `npm`.
 
-The Board opens a Session in a split pane below the page and needs AoE 1.29.0
-or newer.
-
 ## Install into Agent of Empires
 
 ```bash
@@ -143,14 +140,13 @@ reference: facets GitHub CI, GitHub review, GitHub PR and GitHub comments over
 ### Opening Cards
 
 Clicking a Card opens its Session. With the dashboard's split view on (the
-button in the page header), the Session opens below the Board instead, and its
-Card is outlined.
+button in the page header on a wide screen), the Session opens below the
+Board instead, and its Card is outlined.
 
 A Card's `⋯` button or right-click opens the dashboard's session menu, the
 same one as the sidebar: rename, pin, snooze, archive, trash and the rest,
 plus, on an editable Board, a **Move to** entry for each other Stage column,
-and for the Card's own archive or trash Column to retry its action. On a dashboard without that menu,
-`⋯` opens the Board's own **Move to** menu.
+and for the Card's own archive or trash Column to retry its action.
 
 ### Moving Cards
 
